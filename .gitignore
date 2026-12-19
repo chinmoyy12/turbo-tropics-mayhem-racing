@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.dev-dist/
+.unit-tests-bundle.mjs
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
