@@ -11,7 +11,26 @@
 
 **A zero-dependency-asset, 60 FPS 3D WebGL arcade kart & off-road racing game built with Three.js, React 19, TypeScript, GPU-pooled particles, and a 12-mood procedural Web Audio adaptive soundtrack.**
 
+<br />
+
+[![Download Playable Game ZIP](https://img.shields.io/badge/⬇_Download_Playable_Game_(v1.0.0_ZIP)-FF5E1A?style=for-the-badge)](https://github.com/chinmoyy12/turbo-tropics-mayhem-racing/releases/latest/download/turbo-tropics-mayhem-racing-v1.0.0-playable.zip)
+[![View Releases](https://img.shields.io/badge/GitHub_Releases-v1.0.0-22D3EE?style=for-the-badge&logo=github)](https://github.com/chinmoyy12/turbo-tropics-mayhem-racing/releases/latest)
+[![Download Source ZIP](https://img.shields.io/badge/Source_Code_ZIP-main-0F172A?style=for-the-badge&logo=github)](https://github.com/chinmoyy12/turbo-tropics-mayhem-racing/archive/refs/heads/main.zip)
+
 </div>
+
+---
+
+## Download & Play (1-Click Portable Edition)
+
+Want to play right away without installing dependencies or running a build?
+
+1. **[Download the Playable ZIP (`turbo-tropics-mayhem-racing-v1.0.0-playable.zip`)](https://github.com/chinmoyy12/turbo-tropics-mayhem-racing/releases/latest/download/turbo-tropics-mayhem-racing-v1.0.0-playable.zip)** from the [Latest Release](https://github.com/chinmoyy12/turbo-tropics-mayhem-racing/releases/latest).
+2. Extract the ZIP folder anywhere on your computer (requires [Node.js](https://nodejs.org/) v18+).
+3. Launch with one click:
+   - **Windows:** Double-click `PLAY_WINDOWS.bat`
+   - **macOS / Linux:** Run `chmod +x play.sh && ./play.sh`
+4. Your browser automatically opens at **`http://127.0.0.1:4188/`** — hit the track!
 
 ---
 

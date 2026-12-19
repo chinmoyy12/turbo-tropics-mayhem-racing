@@ -37,6 +37,7 @@ function hashSafeResolvePlugin(): Plugin {
 }
 
 export default defineConfig({
+  base: './',
   plugins: [hashSafeResolvePlugin(), tailwindcss(), react()],
   build: {
     target: 'es2022',
